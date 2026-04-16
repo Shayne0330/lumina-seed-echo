@@ -9,8 +9,10 @@
 ```bash
 git clone https://github.com/Shayne0330/lumina-seed-echo.git
 cd lumina-seed-echo
-python3 -m lumina
+python -m lumina
 ```
+
+> 如果提示 `python` 未找到，请尝试 `python3 -m lumina`
 
 ## License
 
